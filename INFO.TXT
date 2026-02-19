@@ -1,0 +1,3 @@
+https://data.mendeley.com/datasets/z732f9pwxt/1?utm_source=chatgpt.com
+
+pedirle a la ia que me haga un dashboard en localhost donde pueda subir una imagen y la trabaje

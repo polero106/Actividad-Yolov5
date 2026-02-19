@@ -1,0 +1,8 @@
+# Dataset personalizado para Detección de Basura
+path: C:\Users\Techie7\Downloads\Actividad_1\data # ruta absoluta para evitar fallos
+train: train/images
+val: valid/images
+
+# Classes
+nc: 6
+names: ['cardboard', 'glass', 'metal', 'paper', 'plastic', 'trash']
